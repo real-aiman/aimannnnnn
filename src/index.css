@@ -1,0 +1,28 @@
+/* Container for centering */
+.romania-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+/* Flag Frame with Curves */
+.romania-frame-box {
+  width: 300px;
+  height: 180px;
+  border: 2px solid #000;
+  overflow: hidden;
+  display: flex; /* Vertical stripes ke liye flex zaruri hai */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Label styling */
+.romania-label {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-top: 15px;
+  color: #333;
+}
